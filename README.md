@@ -84,6 +84,7 @@ These tools help organizations meet PCI DSS 6.4.3 (script management and authori
 - [Imperva Client-Side Protection](https://www.imperva.com/products/client-side-protection-csp/) - Discovers and inventories scripts, enforces authorization, verifies integrity via cryptographic hashing
 - [Feroot](https://www.feroot.com/) - Script authorization, integrity verification, inventory management, real-time change detection
 - [DataDome Page Protect](https://datadome.co/products/page-protect/) - Automated script discovery, inventory, authorization, integrity monitoring, real-time tamper detection
+- [Oplet ScriptGuard](https://scriptguard.oplet.nz) - Agentless real-browser PCI DSS 6.4.3/11.6.1 scanner, QSA evidence packs, and [MIT CLI / GitHub Action](https://github.com/danvj/oplet-scriptguard) (with SARIF 2.1.0 & offline HAR support)
 - [SecurityMetrics Shopping Cart Monitor](https://www.securitymetrics.com/shopping-cart-monitor) - Cloud-based Web Integrity Monitoring without installation or configuration
 - [Foregenix File Integrity Monitoring](https://www.foregenix.com/services/compliance-and-risk/pci-dss) - Cryptographic hashing to verify and monitor script integrity
 - [SourceDefense](https://sourcedefense.com/) - Script inventory, authorization, integrity monitoring with free tier for single page
