@@ -73,6 +73,7 @@ A curated list of PCI DSS–related resources: standards, SAQs, guidance, toolin
 
 - [NIST SP 800-53 Mapping](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final) - PCI DSS control mappings
 - [OWASP Secure Coding Practices](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/) - Requirement 6 guidance
+- [PCI DSS v4 for Payment Analysts](https://elikalinn.com/guides/pci-dss-for-payment-analysts/) - Scope, card data that may be stored, and how the checkout design decides the SAQ
 - [SANS PCI DSS Checklist](https://www.sans.org/white-papers/32969/) - Implementation checklist
 - [E-commerce Requirements](https://blog.pcisecuritystandards.org/coffee-with-the-council-podcast-guidance-for-pci-dss-e-commerce-requirements-effective-after-31-march-2025) - Post-March 2025 guidance
 
