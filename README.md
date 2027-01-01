@@ -31,7 +31,13 @@ A curated list of PCI DSS–related resources: standards, SAQs, guidance, toolin
 
 - [SAQ A](https://www.pcisecuritystandards.org/documents/SAQ_A_v3.pdf) - For fully outsourced e-commerce
 - [SAQ A-EP](https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-A-EP.pdf) - Partial e-commerce outsourcing
+- [SAQ B](https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-B.pdf) - Imprint machines or dial-out terminals
+- [SAQ B-IP](https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-B-IP.pdf) - Standalone IP-connected PTS terminals
+- [SAQ C](https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-C.pdf) - Payment application systems connected to the internet
+- [SAQ C-VT](https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-C-VT.pdf) - Web-based virtual terminals on an isolated computer
 - [SAQ D](https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf) - All other merchants and service providers
+- [SAQ P2PE](https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-P2PE.pdf) - Terminals in a PCI-listed P2PE solution
+- [SAQ Finder](https://farsec.com.pk/pci-dss-compliance-pakistan/#form) - Free browser tool (English and Urdu) that suggests the SAQ from how you take cards and drafts a message to your acquirer
 - [ROC Template](https://www.pcisecuritystandards.org/assessors_and_solutions/report_on_compliance) - For QSA assessments
 
 ## Tooling & Frameworks
